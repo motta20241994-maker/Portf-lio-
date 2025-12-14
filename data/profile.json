@@ -1,0 +1,86 @@
+{
+  "name": "Celso de Oliveira Motta Filho",
+  "photo": "https://avatars.githubusercontent.com/u/140261001?s=400&u=1d467c0d071dd9c9da2a6df59f24b3d2f7efae45&v=4",
+  "job": "Administrative Analyst",
+  "location": "São Paulo - SP",
+  "phone": "(11) 93395-5946",
+  "email": "celso_motto@hotmail.com",
+  "skills": {
+    "hardSkills": [
+      {
+        "name": "CSS",
+        "logo": "https://raw.githubusercontent.com/digitalinnovationone/js-developer-portfolio/main/data/imgs/css.png"
+      },
+      {
+        "name": "Java",
+        "logo": "https://raw.githubusercontent.com/digitalinnovationone/js-developer-portfolio/main/data/imgs/java.png"
+      },
+      {
+        "name": "Git",
+        "logo": "https://raw.githubusercontent.com/digitalinnovationone/js-developer-portfolio/main/data/imgs/git.png"
+      },
+      {
+        "name": "Github",
+        "logo": "https://raw.githubusercontent.com/digitalinnovationone/js-developer-portfolio/main/data/imgs/github.png"
+      },
+      {
+        "name": "Mysql",
+        "logo": "https://raw.githubusercontent.com/digitalinnovationone/js-developer-portfolio/main/data/imgs/mysql.png"
+      },
+      {
+        "name": "VsCode",
+        "logo": "https://raw.githubusercontent.com/digitalinnovationone/js-developer-portfolio/main/data/imgs/vscode.png"
+      }
+    ],
+    "softSkills": [
+      "Criatividade",
+      "Resiliência",
+      "Trabalho em equipe",
+      "Flexibilidade",
+      "Organização"
+    ]
+  },
+  "languages": [
+    "Português BR",
+    "Inglês (intermediário)"
+  ],
+  "portfolio": [
+    {
+      "name": "Gestão de Informatica Para Negocios",
+      "url": "https://www.fatecmaua.com.br/informatica-para-negocios/",
+      "github": true
+    },
+    {
+      "name": "Curso Ministrado na DIO para a criação de uma pagina similar ao Wikipédia ",
+      "url": "https://github.com/CelsoPlayMotta/wikpedia",
+      "github": true
+    },
+    {
+      "name": "Curso Ministrado na DIO para a criação de uma Pokedex",
+      "url": "https://github.com/CelsoPlayMotta/js-developer-pokedex",
+      "github": true
+    },
+    {
+      "name": "Curso Ministrado na DIO para a criação de uma página de portfolio",
+      "url": "https://github.com/CelsoPlayMotta/js-developer-portfolio",
+      "github": true
+    }
+  ],
+  "professionalExperience": [
+     {
+      "name": "Administrative Analyst",
+      "period": "Atual",
+      "description": "Analista de contratos, com atuação em gerenciamento de dados e levantamento de informações estratégicas para apoio à tomada de decisões."
+    },
+    {
+      "name": "registration and logistics support",
+      "period": "2015 a 2018",
+      "description": "É um grande prazer fazer parte deste time fantástico ajudar as áreas de logistica e cadastro a otimizarem suas trataivas ."
+    },
+    {
+      "name": "Game developer",
+      "period": "freelance",
+      "description": "Desenvolver e criar jogos é um trabalho e experiência de criatividade e oportunidade para soluções de problemas, trabalho na área de designer e levil designe."
+    }
+  ]
+}
